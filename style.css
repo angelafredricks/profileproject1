@@ -1,32 +1,119 @@
+/* Apply Roboto font */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto', sans-serif;
     margin: 0;
+    padding: 0;
+    line-height: 1.6;
 }
 
-nav ul {
+/* Navbar styling */
+.navbar {
+    background: hsl(0, 5%, 8%);
+    padding: 10px 20px;
+}
+
+.nav-links {
     list-style: none;
-    background: rgb(95, 20, 207);
-    padding: 15px;
     display: flex;
-    gap: 20px;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
 }
 
-nav a {
-    color: white;
+.nav-links li a {
+    color: rgba(211, 208, 216, 0.943);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links li a:hover {
+    text-decoration: underline;
+}
+
+/* Section styling */
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Home section */
+.home-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.profile-img {
+    width: 250px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Work table */
+.work-table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+.work-table th,
+.work-table td {
+    padding: 10px;
+    border: 1px solid #555;
+}
+
+.work-table th {
+    background: #c9c8d0;
+}
+
+/* Resume button */
+.resume-btn {
+    background: #e3dcdc;
+    color: rgb(152, 9, 9);
+    padding: 10px 20px;
+    border-radius: 6px;
     text-decoration: none;
 }
 
-section {
-    padding: 20px;
+.resume-btn:hover {
+    background: black;
 }
 
-form {
+/* Contact form */
+.contact-form {
+    width: 60%;
+    margin: auto;
     display: flex;
     flex-direction: column;
-    max-width: 400px;
+    gap: 15px;
 }
 
-form input, form textarea {
-    margin-bottom: 10px;
+input, textarea {
     padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: rgb(84, 11, 201);
+}
+
+/* Responsive design */
+@media(max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contact-form {
+        width: 90%;
+    }
+
+    .profile-img {
+        width: 180px;
+    }
 }
